@@ -18,20 +18,20 @@ export const ExpandGrid: React.FC<ExpandGridProps> = ({
   const childrenArray = Children.toArray(children);
 
   const [amountOfElementsShown, setAmountOfElementsShown] = useState(
-    rowAmount * initialRowsShown
+    rowAmount * initialRowsShown,
   );
 
   const canShowMore = amountOfElementsShown < childrenArray.length;
 
   function onShowMore() {
     setAmountOfElementsShown(
-      amountOfElementsShown + rowAmount * viewMoreAmount
+      amountOfElementsShown + rowAmount * viewMoreAmount,
     );
   }
 
   if (amountOfElementsShown % rowAmount !== 0) {
     setAmountOfElementsShown(
-      amountOfElementsShown + (rowAmount - (amountOfElementsShown % rowAmount))
+      amountOfElementsShown + (rowAmount - (amountOfElementsShown % rowAmount)),
     );
   }
 
@@ -42,7 +42,7 @@ export const ExpandGrid: React.FC<ExpandGridProps> = ({
 
   return (
     <>
-      <div className={`grid ${gridCols[rowAmount]} gap-1.5 auto-rows-fr`}>
+      <div className={`grid ${gridCols[rowAmount]} gap-2 auto-rows-fr`}>
         {childrenArray.slice(0, amountOfElementsShown).map((child) => child)}
       </div>
       {canShowMore && (

@@ -8,8 +8,8 @@ export const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="w-full bg-base-primary flex justify-center">
-      <div className="flex justify-between w-full md:w-180 p-4 px-3 sm:px-4 md:px-0 items-center">
+    <footer className="w-full bg-base-primary flex justify-center md:px-4">
+      <div className="flex justify-between w-full md:w-page-width p-4 px-3 sm:px-4 md:px-0 items-center">
         <p className="font-medium text-xs text-text-secondary">
           &copy; {currentYear} anthony-lynn.com
         </p>

@@ -43,11 +43,10 @@
 }
 
 @theme {
-  --color-link-color: #5ca3ff;
   --color-purple-accent-color: #cc80ff;
   --color-orange-accent-color: #ffb682;
 
-  --animate-delayed-bounce: bounce 1.5s infinite;
+  --spacing-page-width: 768px;
 
   @keyframes bounce {
     0%,

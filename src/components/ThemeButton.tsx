@@ -33,9 +33,9 @@ export const ThemeButton: React.FC = () => {
       onClick={changeTheme}
     >
       {theme === "dark" ? (
-        <SunIcon className="fill-orange-accent-color h-4 group-hover:fill-text-secondary" />
+        <SunIcon className="fill-orange-accent-color h-4 sm:h-5 group-hover:fill-text-secondary" />
       ) : (
-        <MoonIcon className="fill-purple-accent-color stroke-purple-accent-color h-4 group-hover:fill-text-secondary" />
+        <MoonIcon className="fill-purple-accent-color stroke-purple-accent-color h-5 group-hover:fill-text-secondary" />
       )}
     </button>
   );
