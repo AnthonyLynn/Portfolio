@@ -40,28 +40,15 @@ export const ExperienceSection: React.FC = () => {
         {showExperience ? (
           <>
             <Experience
-              institutionLogo={"/images/FreelanceLogo.svg"}
-              beginDate={"Jan 2020"}
-              endDate={"Present"}
-              companyName={"Freelance"}
-              roleTitle={"Software Engineer"}
-              descriptions={[
-                "Developed React applications with Typescript and Tailwind CSS based on Figma mockups, delivering pixel perfect responsive design across different devices.",
-                "Integrating third-party REST APIs with custom hooks and context APIs, improving user engagement and satisfaction.",
-                "Recognized for rapidly delivering high-quality applications under tight deadlines, contributing to project success and wins during code jams and sprints.",
-              ]}
-              externalLinks={[]}
-            />
-            <Experience
               institutionLogo={"/images/AquariumReptileDenCompanyLogo.png"}
               beginDate={"Jun 2025"}
               endDate={"Aug 2025"}
               companyName={"Electric City Aquarium & Reptile Den"}
               roleTitle={"Front-End Software Engineer"}
               descriptions={[
-                "Streamlined development workflows by documenting and testing UI with Storybook, creating a catalog of reusable components with consistent design and reducing development time.",
-                "Wrote unit tests with Vitest, achieving 80% test coverage and reducing production bugs, increasing the confidence of stakeholders in the product.",
-                "Improved team efficiency by collaborating in an Agile environment using Jira and GitHub, meeting sprint goals and exceeding stakeholder expectations.",
+                "Delivered a robust application by achieving more than 80% project code coverage by writing unit tests.",
+                "Streamlined development by building a library of reusable components, isolating and documenting them within Storybook.",
+                "Presented a finished project by collaborating with team members, - using agile methodologies and project management software.",
               ]}
               externalLinks={[
                 {
@@ -73,13 +60,26 @@ export const ExperienceSection: React.FC = () => {
             <Experience
               institutionLogo={"/images/ColdStoneCreameryLogo.png"}
               beginDate={"May 2021"}
-              endDate={"Current"}
+              endDate={"Present"}
               companyName={"ColdStone Creamery"}
               roleTitle={"Assistant Manager"}
               descriptions={[
-                "Took ownership of overseeing daily operations in a fast paced environment, ensuring smooth execution, and improving customer satisfaction.",
-                "Mentored and guided team members in daily activities and practices, fostering a collaborative and high-functioning team.",
-                "Built leadership, teamwork, and problem-solving skills transferable to collaborative software development.",
+                "Ensure customer satisfaction by overseeing store operations and helping customers with their orders.",
+                "Train crew members by demonstrating tasks and guiding hands-on practice, fostering a collaborative and productive work environment.",
+                "Adapt to unplanned situations by working with store owners, taking charge, and solving problems.",
+              ]}
+              externalLinks={[]}
+            />
+            <Experience
+              institutionLogo={"/images/FreelanceLogo.svg"}
+              beginDate={"Jan 2020"}
+              endDate={"Present"}
+              companyName={"Freelance"}
+              roleTitle={"Software Engineer"}
+              descriptions={[
+                "Brainstorm and design interactive user-focused products by setting up team meetings, shared documents, and role specific tasks.",
+                "Complete commissions for clients, creating and modifying project features based on requests/feedback.",
+                "Apply language style guides and SOLID principles to make code readable and scalable, refactoring old code to meet industry standard.",
               ]}
               externalLinks={[]}
             />
