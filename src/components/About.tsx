@@ -31,11 +31,10 @@ export const About: React.FC = () => {
           </a>
         </div>
         <p className="text-text-secondary text-sm text-center sm:text-left">
-          Full Stack MERN Engineer building scalable, user-centered applications
-          with React, JavaScript, and TypeScript. With a background in
-          interactive media and game development, I bring a creative approach to
-          solving complex problems. I collaborate effectively across teams to
-          turn ideas into high-performing digital products that deliver value.
+          Highly motivated Full-Stack Software Developer with 2+ years building
+          scalable applications with React and FastAPI. Proven ability to
+          translate complex business requirements into functional code while
+          maintaining a high bar for code quality and proactive communication.
         </p>
         <p className="text-sm text-center sm:text-left">
           Ask the chatbot about me!

@@ -40,6 +40,20 @@ export const ExperienceSection: React.FC = () => {
         {showExperience ? (
           <>
             <Experience
+              institutionLogo={"/images/CatalyteLogo.jpg"}
+              beginDate={"Aug 2026"}
+              endDate={"Dec 2026"}
+              companyName={"Catalyte"}
+              roleTitle={"Back-End Python Engineer"}
+              descriptions={[
+                "Architected a RESTful API using FastAPI and SQLAlchemy to handle JWT-secured employee authentication and coffee-shop operations (recipe costing, ingredient and vendor tracking, promotions), using Pydantic schema validation to enforce input rules such as password complexity, promo code formats, and date ranges.",
+                "Implemented complex database schemas in PostgreSQL, optimizing for data integrity with normalized relationships, unique and foreign-key constraints, and soft deletes that preserve historical records.",
+                "Utilized AI-assisted development (Prompt Engineering) to accelerate prototyping and perform exhaustive debugging and code refactoring.",
+                "Participated in Daily Standups and Sprint Planning within a Scrum team, consistently meeting or exceeding project requirements through proactive risk analysis.",
+              ]}
+              externalLinks={[]}
+            />
+            <Experience
               institutionLogo={"/images/AquariumReptileDenCompanyLogo.png"}
               beginDate={"Jun 2025"}
               endDate={"Aug 2025"}
@@ -67,19 +81,6 @@ export const ExperienceSection: React.FC = () => {
                 "Ensure customer satisfaction by overseeing store operations and helping customers with their orders.",
                 "Train crew members by demonstrating tasks and guiding hands-on practice, fostering a collaborative and productive work environment.",
                 "Adapt to unplanned situations by working with store owners, taking charge, and solving problems.",
-              ]}
-              externalLinks={[]}
-            />
-            <Experience
-              institutionLogo={"/images/FreelanceLogo.svg"}
-              beginDate={"Jan 2020"}
-              endDate={"Present"}
-              companyName={"Freelance"}
-              roleTitle={"Software Engineer"}
-              descriptions={[
-                "Brainstorm and design interactive user-focused products by setting up team meetings, shared documents, and role specific tasks.",
-                "Complete commissions for clients, creating and modifying project features based on requests/feedback.",
-                "Apply language style guides and SOLID principles to make code readable and scalable, refactoring old code to meet industry standard.",
               ]}
               externalLinks={[]}
             />
